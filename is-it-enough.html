@@ -5,21 +5,57 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>is it enough</title>
 	<link rel="stylesheet" href="style.css">
+
+	<style>
+		* {
+			margin:0;
+			box-sizing: border-box; 
+		}
+		
+		body > * {
+			/* outline: 1px solid green; */
+			min-height: 100vh;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			flex-direction: column;
+		}
+
+		#fixed{
+			position: fixed;
+			top: 0; left: 0;
+			width: 100%;
+			justify-content: space-between;
+			padding: 10vh;
+		}
+
+		body{scroll-snap-type: y mandatory;}
+		body > * { scroll-snap-align: start;}
+
+		body > * {font-size: 8vw;}
+
+		#fixed{font-style: italic;}
+		section:nth-of-type(1){background: pink;color: darkmagenta;}
+		section:nth-of-type(2){background: magenta;color: yellow;}
+		section:nth-of-type(3){background: cyan;color: rgb(118, 62, 10);}
+		section:nth-of-type(4){background: green;color: rgb(255, 96, 197);}
+		section:nth-of-type(5){background: red;color: orange;}
+	</style>
 </head>
 
 <body>
+<div id="fixed">
+	<h1>is it</h1>
+	<h1>enough?</h1>
+</div>
+<section><h1>complicated</h1></section>
+	<section><h1>simple</h1></section>
+	<section><h1>crazy</h1></section>
+	<section><h1>beautiful</h1></section>
+	<section><h1>stupid</h1></section>
+	
 
-	<style>
-		body{
-			background-color: magenta;
-			color: yellow;}
-
-		li b{
-			font-size: 25px;}
-
-		li{ font-size: 45px;}
-	</style>
-	<h1>Laurie Anderson</h1>
+	<!-- <h1>Laurie Anderson</h1>
 	
 	<ul>
 		<li>Is it <b>complicated</b> enough? </li>
@@ -27,7 +63,7 @@
 		<li>Is it <b>crazy</b> enough? </li>
 		<li>Is it <b>beautiful</b> enough? </li>
 		<li>Is it <b>stupid</b> enough?</li>
-	</ul>
+	</ul> -->
 
 
 
